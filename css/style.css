@@ -1,0 +1,82 @@
+/* ==========================================================================
+   Design Moderne - To-Do List PHP
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  --card-bg: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --radius: 12px;
+  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+}
+
+/* Base du corps avec la police Lato */
+body {
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 20px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Tous les titres utilisent la police Playfair Display */
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+h1, .h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  letter-spacing: -0.02em;
+}
+
+/* Style des cartes et conteneurs */
+.card, form {
+  background: var(--card-bg);
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* Boutons */
+.btn-primary, button[type="submit"] {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 10px 20px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover, button[type="submit"]:hover {
+  background-color: var(--primary-hover) !important;
+  transform: translateY(-1px);
+}
+
+/* En-tête des tableaux */
+table th {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Pied de page */
+footer {
+  font-family: 'Lato', sans-serif;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #cbd5e1;
+  color: var(--text-muted);
+}
